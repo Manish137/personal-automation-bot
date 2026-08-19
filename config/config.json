@@ -1,0 +1,9 @@
+{
+  "telegramBotToken": "YOUR_TELEGRAM_BOT_TOKEN",
+  "allowedUserId": "YOUR_TELEGRAM_USER_ID",
+  "defaultSettings": {
+    "maxShoppingResults": 3,
+    "requireConfirmationForBookings": true,
+    "headlessBrowser": true
+  }
+}
